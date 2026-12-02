@@ -31,6 +31,26 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
+#EXTINF:-1,|UK| EPL01 FOOT
+http://luxtv.one:80/electro757/5553338889/187133
+#EXTINF:-1,|UK| EPL02 FOOT
+http://luxtv.one:80/electro757/5553338889/187134
+#EXTINF:-1,|UK| EPL03 FOOT
+http://luxtv.one:80/electro757/5553338889/187135
+#EXTINF:-1,|UK| EPL04 FOOT
+http://luxtv.one:80/electro757/5553338889/187136
+#EXTINF:-1,|UK| EPL05 FOOT
+http://luxtv.one:80/electro757/5553338889/187137
+#EXTINF:-1,|UK| EPL06 FOOT
+http://luxtv.one:80/electro757/5553338889/187138
+#EXTINF:-1,|UK| EPL07 FOOT
+http://luxtv.one:80/electro757/5553338889/187139
+#EXTINF:-1,|UK| EPL08 FOOT
+http://luxtv.one:80/electro757/5553338889/187140
+#EXTINF:-1,|UK| EPL09 FOOT
+http://luxtv.one:80/electro757/5553338889/187141
+#EXTINF:-1,|UK| EPL10 FOOT
+http://luxtv.one:80/electro757/5553338889/187142
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1

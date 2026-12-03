@@ -35,6 +35,10 @@ https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd
 #EXTINF:-1,|EHF| 🤾 European Championship Women : Turkey W 🇹🇷 vs Greece W 🇬🇷 link 2
 http://176.65.153.40:6001/play/a02b/index.m3u8
+#EXTINF:-1,|EHF|🤾 European Championship Women : Hungary W 🇭🇺 vs Montenegro W 🇲🇪 link 1
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1,|EHF|🤾 European Championship Women : Hungary W 🇭🇺 vs Montenegro W 🇲🇪 link 2
+http://caffe.link:25461/5144prvitvnared655/6362gsnwvscretp65363/1513
 #EXTINF:-1,|UK| EPL01 FOOT
 http://luxtv.one:80/electro757/5553338889/187133
 #EXTINF:-1,|UK| EPL02 FOOT

@@ -35,48 +35,6 @@ https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
 #EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
-#EXTINF:-1,|UK| EPL01 FOOT
-http://luxtv.one:80/electro757/5553338889/187133
-#EXTINF:-1,|UK| EPL02 FOOT
-http://luxtv.one:80/electro757/5553338889/187134
-#EXTINF:-1,|UK| EPL03 FOOT
-http://luxtv.one:80/electro757/5553338889/187135
-#EXTINF:-1,|UK| EPL04 FOOT
-http://luxtv.one:80/electro757/5553338889/187136
-#EXTINF:-1,|UK| EPL05 FOOT
-http://luxtv.one:80/electro757/5553338889/187137
-#EXTINF:-1,|UK| EPL06 FOOT
-http://luxtv.one:80/electro757/5553338889/187138
-#EXTINF:-1,|UK| EPL07 FOOT
-http://luxtv.one:80/electro757/5553338889/187139
-#EXTINF:-1,|UK| EPL08 FOOT
-http://luxtv.one:80/electro757/5553338889/187140
-#EXTINF:-1,|UK| EPL09 FOOT
-http://luxtv.one:80/electro757/5553338889/187141
-#EXTINF:-1,|UK| EPL10 FOOT
-http://luxtv.one:80/electro757/5553338889/187142
-#EXTINF:-1,|UK| SKY SPORTS PREMIER LEAGUE
-https://papacito.cfd/m3u/now-sky-sports-premier-league43434/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zcG9ydHMtcHJlbWllci1sZWFndWU0MzQzNCIsImlhdCI6MTc5NjIzNzExOSwiZXhwIjoxNzk2MjY1OTE5LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.T1TltB6b-OZKsg2UF9jf-ybHcNFE-NEcrXpe3E2K0dY
-#EXTINF:-1,|UK| SKY SPORTS F1
-https://papacito.cfd/m3u/now-skwewewe/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNrd2V3ZXdlIiwiaWF0IjoxNzk2MjM3MjAwLCJleHAiOjE3OTYyNjYwMDAsImlwIjoiODYuMTIwLjEyNi43MyIsInVpZCI6ImVjMDY3NDVjLWVjMGEtNGQzNC04MWVhLTg1OTk4NDljODM2OCJ9.lScT54nOxLiSL0XNosWDv-obLNg7-WvS705Hd3Tl37k
-#EXTINF:-1,|UK| SKY SPORTS GOLF
-https://papacito.cfd/m3u/now-334434/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LTMzNDQzNCIsImlhdCI6MTc5NjIzNzI1NywiZXhwIjoxNzk2MjY2MDU3LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.Rg9o4DrZw-0b6tmyVKXMST1F0WzWGP9dhX6hOEMfiGM
-#EXTINF:-1,|UK| SKY SPORTS CRICKET
-https://papacito.cfd/m3u/now-sky-sports-cricket343/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zcG9ydHMtY3JpY2tldDM0MyIsImlhdCI6MTc5NjIzNzMxOCwiZXhwIjoxNzk2MjY2MTE4LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.C4XSgtXWPCcnslKAllJAqfrvZl82CcJfczWHXkKSGGo
-#EXTINF:-1,NZ: Sky Sport 1 HD
-http://luxtv.one:80/electro757/5553338889/186880
-#EXTINF:-1,NZ: Sky Sport 2 HD
-http://luxtv.one:80/electro757/5553338889/186881
-#EXTINF:-1,NZ: Sky Sport 3 HD
-http://luxtv.one:80/electro757/5553338889/186882
-#EXTINF:-1,NZ: Sky Sport 4 HD
-http://luxtv.one:80/electro757/5553338889/186883
-#EXTINF:-1,NZ: Sky Sport 5 HD
-http://luxtv.one:80/electro757/5553338889/186884
-#EXTINF:-1,NZ: Sky Sport 6 HD
-http://luxtv.one:80/electro757/5553338889/186885
-#EXTINF:-1,NZ: Sky Sport 7 HD
-http://luxtv.one:80/electro757/5553338889/186886
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
@@ -94,7 +52,7 @@ http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD
 http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
-http://92.83.151.161:8808/play/a049/index.m3u8
+http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)

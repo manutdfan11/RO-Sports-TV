@@ -33,10 +33,8 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:-1,|EHF| 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
-#EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 link 1
-http://82.218.39.80:8080/stream/channelid/1624484662?profile=pass
-#EXTINF:-1,|EHF|🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 link 2
-http://85.187.232.3:5050/udp/239.100.101.31:8888
+#EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷
+https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:-1,|UK| EPL01 FOOT
 http://luxtv.one:80/electro757/5553338889/187133
 #EXTINF:-1,|UK| EPL02 FOOT

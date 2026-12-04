@@ -31,14 +31,12 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1,|EHF| 🤾 European Championship Women : Turkey W 🇹🇷 vs Greece W 🇬🇷 link 1
-https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd
-#EXTINF:-1,|EHF| 🤾 European Championship Women : Turkey W 🇹🇷 vs Greece W 🇬🇷 link 2
-http://176.65.153.40:6001/play/a02b/index.m3u8
-#EXTINF:-1,|EHF|🤾 European Championship Women : Hungary W 🇭🇺 vs Montenegro W 🇲🇪 link 1
-http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1,|EHF|🤾 European Championship Women : Hungary W 🇭🇺 vs Montenegro W 🇲🇪 link 2
-http://caffe.link:25461/5144prvitvnared655/6362gsnwvscretp65363/1513
+#EXTINF:-1,|EHF| 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 link 1
+http://82.218.39.80:8080/stream/channelid/1624484662?profile=pass
+#EXTINF:-1,|EHF|🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷 link 2
+http://85.187.232.3:5050/udp/239.100.101.31:8888
 #EXTINF:-1,|UK| EPL01 FOOT
 http://luxtv.one:80/electro757/5553338889/187133
 #EXTINF:-1,|UK| EPL02 FOOT

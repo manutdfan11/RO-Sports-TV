@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv2.png",FRF TV 2
 https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142243&to=1796171043&session=lijHeO2FRg3hW9k1&source=cms&token=1L_13li_uqm2JL664jXL7J2pons=
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3
-https://serifos.cdn.dejacast.com/live/frftv3/tracks-v1a1/mono.ts.m3u8?from=1796318308&to=1796347108&session=xGi45U6CILdOXQiu&source=cms&token=HfLdk6z5aM4ErLi1s9FSdFVrVd0=
+https://ios.cdn.dejacast.com/live//frftv3/tracks-v1a1/mono.ts.m3u8?from=1796459665&to=1796488465&session=yMzLQUKxXlZMDjzK&source=cms&token=LyTpWoC-WLaKWpStlfA9k7nd68w=
 #EXTINF:-1 tvg-id="AntenaSport.ro@HD" "tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg",Antena Sport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV1.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 1 (1080p)

@@ -31,8 +31,8 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1,|EHF| 🤾 European Championship Women : Sweden W 🇸🇪 vs Germany W 🇩🇪
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1,|EPL CHAMPIONSHIP| Watford vs. Millwall
+https://papacito.cfd/m3u/2113620/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYyMCIsImlhdCI6MTc5NjQ3MjQyMSwiZXhwIjoxNzk2NTAxMjIxLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.1qvDj-bYIe6C6qWOODK5oN0KOEDHSqv8B7m0VWGvVZE
 #EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD

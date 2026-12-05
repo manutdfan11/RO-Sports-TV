@@ -35,6 +35,10 @@ https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 https://papacito.cfd/m3u/2113620/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYyMCIsImlhdCI6MTc5NjQ3MjQyMSwiZXhwIjoxNzk2NTAxMjIxLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.1qvDj-bYIe6C6qWOODK5oN0KOEDHSqv8B7m0VWGvVZE
 #EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk@HD",Sky Sports Football HD
+https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
+#EXTINF:-1 tvg-id="SkySportsPremierLeague.uk@HD",Sky Sports Premier League HD
+https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 https://zzytv.ddns.net/stream/Voyo-Sport-1-HD.ts
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
@@ -67,7 +71,7 @@ http://92.5.166.217:3000/direct/2467663593
 http://91.235.165.117:8002/play/a093/index.m3u8
 #EXTINF:-1,EuroSport 2 HD
 http://91.235.165.117:8002/play/a085/index.m3u8
-#EXTINF:-1 tvg-id="EuroSport4K.ro@4K" "tvg-logo="https://dtvnews.hu/sites/default/files/styles/normal_size/public/wide_images/eurosport_4k_wide.png",EuroSport 4K
+#EXTINF:-1 tvg-id="EuroSport4K.ro@4K" "tvg-logo="https://ddtvnews.HDhu/sites/default/files/styles/normal_size/public/wide_images/eurosport_4k_wide.png",EuroSport 4K
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5449.m3u8
 #EXTINF:-1 tvg-id="Fast&FunBox.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Fast%26FunBox.svg",Fast&FunBox HD
 http://92.180.26.103:80/stream/42/index.m3u8

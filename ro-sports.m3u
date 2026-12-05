@@ -41,9 +41,21 @@ https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
 https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 https://zzytv.ddns.net/stream/Voyo-Sport-1-HD.ts
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
+#EXTINF:-1,Voyo Sport 1 HD Backup
+https://zzytv.ddns.net/stream/Test.ts
+#EXTINF:-1,Voyo Sport Live Event 1 HD
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-1-HD.ts
+#EXTINF:-1,Voyo Sport Live Event 2 HD
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-2-HD.ts
+#EXTINF:-1,Voyo Sport Live Event 3 HD
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-3-HD.ts
+#EXTINF:-1,Voyo Sport Live Event 4 HD
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-4-HD.ts
+#EXTINF:-1,Voyo Sport Live Event 5 HD
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-5-HD.ts
+#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 6
 http://89.45.22.101:8011/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
+#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 7
 http://89.45.22.101:8011/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
@@ -66,13 +78,13 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fu
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD (Backup)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n.m3u8
 #EXTINF:-1 tvg-id="Digi4K.ro@4K "tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/DIGI_4K.jpg?utm_source=ro.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",Digi 4K
-http://92.5.166.217:3000/direct/2467663593
+https://zzytv.ddns.net/stream/UHD-DIGI-4K.ts
 #EXTINF:-1,Eurosport 1 HD
 http://91.235.165.117:8002/play/a093/index.m3u8
 #EXTINF:-1,EuroSport 2 HD
 http://91.235.165.117:8002/play/a085/index.m3u8
 #EXTINF:-1 tvg-id="EuroSport4K.ro@4K" "tvg-logo="https://ddtvnews.HDhu/sites/default/files/styles/normal_size/public/wide_images/eurosport_4k_wide.png",EuroSport 4K
-https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5449.m3u8
+https://zzytv.ddns.net/stream/UHD-Eurosport-4K.ts
 #EXTINF:-1 tvg-id="Fast&FunBox.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Fast%26FunBox.svg",Fast&FunBox HD
 http://92.180.26.103:80/stream/42/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/a7b09GAjrqFZWe7yW5y9.png",Fight Box HD
@@ -102,7 +114,7 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fu
 #EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw.m3u8
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
-http://92.180.26.103/stream/80/index.m3u8
+https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm.m3u8
 #EXTINF:-1 tvg-id="PrimaSportPPV2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv2.png",group-title="PPV",Prima Sport PPV 2 HD

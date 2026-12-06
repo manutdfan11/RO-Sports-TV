@@ -32,11 +32,11 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:-1,UK: Sky Sports Main Event HD
-https://zzytv.ddns.net/stream/Sky-Sports-Main-Event-HD.ts
+https://zzytv.ddns.net/stream/Sky-Sports-Main-Event-HD.ts?token=zzytv
 #EXTINF:-1 tvg-id="SkySportsFootball.uk@HD",Sky Sports Football HD
-https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
+https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts?token=zzytv
 #EXTINF:-1 tvg-id="SkySportsPremierLeague.uk@HD",Sky Sports Premier League HD
-https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts
+https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts?token=zzytv
 #EXTINF:-1,HUB Premier 1 HD
 https://zzytv.ddns.net/stream/HUB-Premier-1-HD.ts?token=zzytv
 #EXTINF:-1,HUB Premier 2 HD

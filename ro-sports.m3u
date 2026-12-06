@@ -31,14 +31,62 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1,|EPL CHAMPIONSHIP| Watford vs. Millwall
-https://papacito.cfd/m3u/2113620/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYyMCIsImlhdCI6MTc5NjQ3MjQyMSwiZXhwIjoxNzk2NTAxMjIxLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.1qvDj-bYIe6C6qWOODK5oN0KOEDHSqv8B7m0VWGvVZE
-#EXTINF:-1,|EHF| 🤾 European Championship Women : Austria W 🇦🇹 vs Croatia W 🇭🇷
-https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
+#EXTINF:-1,UK: Sky Sports Main Event HD
+https://zzytv.ddns.net/stream/Sky-Sports-Main-Event-HD.ts
 #EXTINF:-1 tvg-id="SkySportsFootball.uk@HD",Sky Sports Football HD
 https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
 #EXTINF:-1 tvg-id="SkySportsPremierLeague.uk@HD",Sky Sports Premier League HD
 https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts
+#EXTINF:-1,HUB Premier 1 HD
+https://zzytv.ddns.net/stream/HUB-Premier-1-HD.ts
+#EXTINF:-1,HUB Premier 2 HD
+https://zzytv.ddns.net/stream/HUB-Premier-2-HD.ts
+#EXTINF:-1,HUB Premier 3 HD
+https://zzytv.ddns.net/stream/HUB-Premier-3-HD.ts
+#EXTINF:-1,HUB Premier 4 HD
+https://zzytv.ddns.net/stream/HUB-Premier-4-HD.ts
+#EXTINF:-1,HUB Premier 5 HD
+https://zzytv.ddns.net/stream/HUB-Premier-5-HD.ts
+#EXTINF:-1,Now Sports Premier League 1 HD
+https://zzytv.ddns.net/stream/Now-Sports-Premier-League-1-HD.ts
+#EXTINF:-1,Now Sports Premier League 2 HD
+https://zzytv.ddns.net/stream/Now-Sports-Premier-League-2-HD.ts
+#EXTINF:-1,Now Sports Premier League 3 HD
+https://zzytv.ddns.net/stream/Now-Sports-Premier-League-3-HD.ts
+#EXTINF:-1,US: MotoGP
+https://zzytv.ddns.net/stream/US-MotoGP.ts
+#EXTINF:-1,US: fubo Sports Network Xtra
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-Xtra.ts
+#EXTINF:-1,US: fubo Pay Per View
+https://zzytv.ddns.net/stream/US-fubo-Pay-Per-View.ts
+#EXTINF:-1,US: fubo Sports Network 2
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-2.ts
+#EXTINF:-1,US: fubo Sports Network 3
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-3.ts
+#EXTINF:-1,US: fubo Sports Network 4
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-4.ts
+#EXTINF:-1,US: fubo Sports Network 5
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-5.ts
+#EXTINF:-1,US: fubo Sports Network 6
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-6.ts
+#EXTINF:-1,CA: Premier League TV
+https://zzytv.ddns.net/stream/CA-Premier-League-TV.ts
+#EXTINF:-1,CA: Premier League Highlights
+https://zzytv.ddns.net/stream/CA-Premier-League-Highlights.ts
+#EXTINF:-1,CA: fubo Sports Network 2
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-2.ts
+#EXTINF:-1,CA: fubo Sports Network 3
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-3.ts
+#EXTINF:-1,CA: fubo Sports Network 4
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-4.ts
+#EXTINF:-1,CA: fubo Sports Network 5
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-5.ts
+#EXTINF:-1,CA: fubo Sports Network 6
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-6.ts
+#EXTINF:-1,CA: fubo Sports Network 7
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-7.ts
+#EXTINF:-1,CA: fubo Sports Network 8
+https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-8.ts
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 https://zzytv.ddns.net/stream/Voyo-Sport-1-HD.ts
 #EXTINF:-1,Voyo Sport 1 HD Backup

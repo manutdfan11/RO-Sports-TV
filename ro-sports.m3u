@@ -31,79 +31,15 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1,UK: Sky Sports Main Event HD
-https://zzytv.ddns.net/stream/Sky-Sports-Main-Event-HD.ts?token=zzytv
-#EXTINF:-1 tvg-id="SkySportsFootball.uk@HD",Sky Sports Football HD
-https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts?token=zzytv
-#EXTINF:-1 tvg-id="SkySportsPremierLeague.uk@HD",Sky Sports Premier League HD
-https://zzytv.ddns.net/stream/Sky-Sports-Premier-League-HD.ts?token=zzytv
-#EXTINF:-1,HUB Premier 1 HD
-https://zzytv.ddns.net/stream/HUB-Premier-1-HD.ts?token=zzytv
-#EXTINF:-1,HUB Premier 2 HD
-https://zzytv.ddns.net/stream/HUB-Premier-2-HD.ts?token=zzytv
-#EXTINF:-1,HUB Premier 3 HD
-https://zzytv.ddns.net/stream/HUB-Premier-3-HD.ts?token=zzytv
-#EXTINF:-1,HUB Premier 4 HD
-https://zzytv.ddns.net/stream/HUB-Premier-4-HD.ts?token=zzytv
-#EXTINF:-1,HUB Premier 5 HD
-https://zzytv.ddns.net/stream/HUB-Premier-5-HD.ts?token=zzytv
-#EXTINF:-1,Now Sports Premier League 1 HD
-https://zzytv.ddns.net/stream/Now-Sports-Premier-League-1-HD.ts?token=zzytv
-#EXTINF:-1,Now Sports Premier League 2 HD
-https://zzytv.ddns.net/stream/Now-Sports-Premier-League-2-HD.ts?token=zzytv
-#EXTINF:-1,Now Sports Premier League 3 HD
-https://zzytv.ddns.net/stream/Now-Sports-Premier-League-3-HD.ts?token=zzytv
-#EXTINF:-1,US: MotoGP
-https://zzytv.ddns.net/stream/US-MotoGP.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network Xtra
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-Xtra.ts?token=zzytv
-#EXTINF:-1,US: fubo Pay Per View
-https://zzytv.ddns.net/stream/US-fubo-Pay-Per-View.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network 2
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-2.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network 3
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-3.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network 4
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-4.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network 5
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-5.ts?token=zzytv
-#EXTINF:-1,US: fubo Sports Network 6
-https://zzytv.ddns.net/stream/US-fubo-Sports-Network-6.ts?token=zzytv
-#EXTINF:-1,CA: Premier League TV
-https://zzytv.ddns.net/stream/CA-Premier-League-TV.ts?token=zzytv
-#EXTINF:-1,CA: Premier League Highlights
-https://zzytv.ddns.net/stream/CA-Premier-League-Highlights.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 2
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-2.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 3
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-3.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 4
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-4.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 5
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-5.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 6
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-6.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 7
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-7.ts?token=zzytv
-#EXTINF:-1,CA: fubo Sports Network 8
-https://zzytv.ddns.net/stream/CA-fubo-Sports-Network-8.ts?token=zzytv
+#EXTINF:0 tvg-rec="0",Fox Sports 1 HD US
+http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/7322/index.m3u8
+#EXTINF:0 tvg-rec="0",Fox Sports 2 HD US
+http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/7323/index.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-1-HD.ts?token=zzytv
-#EXTINF:-1,Voyo Sport 1 HD Backup
-https://zzytv.ddns.net/stream/Test.ts?token=zzytv
-#EXTINF:-1,Voyo Sport Live Event 1 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-1-HD.ts?token=zzytv
-#EXTINF:-1,Voyo Sport Live Event 2 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-2-HD.ts?token=zzytv
-#EXTINF:-1,Voyo Sport Live Event 3 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-3-HD.ts?token=zzytv
-#EXTINF:-1,Voyo Sport Live Event 4 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-4-HD.ts?token=zzytv
-#EXTINF:-1,Voyo Sport Live Event 5 HD
-https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-5-HD.ts?token=zzytv
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 6
+http://89.45.22.101:8011/play/1/index.m3u8
+#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 http://89.45.22.101:8011/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 7
+#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 http://89.45.22.101:8011/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8

@@ -33,6 +33,8 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
+#EXTINF:0 tvg-rec="0",Championship | Birmingham City - Watford
+https://papacito.cfd/m3u/2113620/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYyMCIsImlhdCI6MTc5Njc1OTM0NywiZXhwIjoxNzk2Nzg4MTQ3LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.wYFtSx8NagxX1MYdahNWwoq3l1G3cwrm7g329ifzLQQ
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1

@@ -31,10 +31,8 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:0 tvg-rec="0",Fox Sports Plus HD US
-https://stream.nuviosports.xyz/api/manifest?kaizu=k1.ZCvws-8vBtcNKgGm.CRCzjMSbpmcrJ_LhL34l7xzel2cApbKHcrtcEOFAN0PsymGIQ0L2Ckp2FADErUMPnkERjeFPNApmUWQ4raL7nUE8aBCVs5gl0pTlM_hNBFpVuskhvK_9H5xE66sT9kVIAQ9SQ5nqQtneW69-ONBeNZnVY51PM0vFb3BE2otUq868rJNOFX7mw4V3NVrEc2sOmSf_j3BR6Q7PRn2uInjy9gT84Q.os1mj_-FXFKCPrO1d0GiLQ&rck=kaizu%3Adlv_event_5d07499e38e6f3d75ef11450%3Aktv_ch_8c47222386cf48fc
-#EXTINF:0 tvg-rec="0",Fox Sports 2 HD US
-http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/7323/index.m3u8
+#EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
+https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
 http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1

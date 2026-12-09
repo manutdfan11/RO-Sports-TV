@@ -84,7 +84,7 @@ http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-https://ios.cdn.dejacast.com/live/prima-sport-5/tracks-v1a1/mono.ts.m3u8?from=1796817873&to=1796846673&session=rlhvNYtMA7a9I8IY&source=cms&token=defen05tcHevQmyS1rKGELV44a4=
+https://ios.cdn.dejacast.com/live/prima-sport-5/prima-sport-5.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="PrimaSport4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-4.png",Prima Sport 4 HD (Backup)
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd.m3u8
 #EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
@@ -92,9 +92,9 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fu
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm.m3u8
+https://ios.cdn.dejacast.com/live/ppv1/ppv1.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="PrimaSportPPV2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv2.png",group-title="PPV",Prima Sport PPV 2 HD
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l.m3u8
+https://ios.cdn.dejacast.com/live/ppv2/ppv2.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="PrimaSportPPV3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv3.png",group-title="PPV",Prima Sport PPV 3 HD
 https://ios.cdn.dejacast.com/live/ppv3/ppv3.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="PrimaSportPPV4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv4.png",group-title="PPV",Prima Sport PPV 4 HD

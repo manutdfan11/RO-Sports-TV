@@ -96,9 +96,9 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2F
 #EXTINF:-1 tvg-id="PrimaSportPPV2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv2.png",group-title="PPV",Prima Sport PPV 2 HD
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l.m3u8
 #EXTINF:-1 tvg-id="PrimaSportPPV3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv3.png",group-title="PPV",Prima Sport PPV 3 HD
-https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1796817873&to=1796846673&session=rlhvNYtMA7a9I8IY&source=cms&token=defen05tcHevQmyS1rKGELV44a4=
+https://ios.cdn.dejacast.com/live/ppv3/ppv3.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="PrimaSportPPV4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv4.png",group-title="PPV",Prima Sport PPV 4 HD
-https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1796817873&to=1796846673&session=rlhvNYtMA7a9I8IY&source=cms&token=defen05tcHevQmyS1rKGELV44a4=
+https://ios.cdn.dejacast.com/live/ppv4/ppv4.m3u8?from=1796847088&to=1796861508&session=cErT3s6YkzkSfiQU&source=cms&token=u5xGDJMI38DnCz6vVvCS8b28sHk=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
 http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD

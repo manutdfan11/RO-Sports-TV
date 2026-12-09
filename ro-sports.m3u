@@ -3,6 +3,9 @@
 https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142243&to=1796171043&session=lijHeO2FRg3hW9k1&source=cms&token=1L_13li_uqm2JL664jXL7J2pons=
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3
 https://ios.cdn.dejacast.com/live//frftv3/tracks-v1a1/mono.ts.m3u8?from=1796459665&to=1796488465&session=yMzLQUKxXlZMDjzK&source=cms&token=LyTpWoC-WLaKWpStlfA9k7nd68w=
+#EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam.png",Hyam
+https://ios.cdn.dejacast.com/live/hyam/tracks-v1a1/mono.ts.m3u8?from=1796817873&to=1796846673&session=rlhvNYtMA7a9I8IY&source=cms&token=defen05tcHevQmyS1rKGELV44a4=
+#EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam2.png",Hyam 2
 #EXTINF:-1 tvg-id="AntenaSport.ro@HD" "tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg",Antena Sport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV1.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 1 (1080p)
@@ -33,58 +36,9 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
-#EXTINF:0 tvg-rec="0",Championship | Birmingham City - Watford
-https://papacito.cfd/m3u/2113620/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYyMCIsImlhdCI6MTc5Njc1OTM0NywiZXhwIjoxNzk2Nzg4MTQ3LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.wYFtSx8NagxX1MYdahNWwoq3l1G3cwrm7g329ifzLQQ
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
-http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
-http://89.45.22.101:8011/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
-http://89.45.22.101:8011/play/a002/index.m3u8
-#EXTINF:19,Dyn Sport 01
-http://46.244.99.71:8181/stream/181/index.m3u8
-#EXTINF:16,Dyn Sport 02
-http://46.244.99.71:8181/stream/182/index.m3u8
-#EXTINF:25,Dyn Sport 03
-http://46.244.99.71:8181/stream/183/index.m3u8
-#EXTINF:25,Dyn Sport 04
-http://46.244.99.71:8181/stream/184/index.m3u8
-#EXTINF:25,Dyn Sport 05
-http://46.244.99.71:8181/stream/185/index.m3u8
-#EXTINF:25,Dyn Sport 09
-http://46.244.99.71:8181/stream/189/index.m3u8
-#EXTINF:25,Dyn Sport 07
-http://46.244.99.71:8181/stream/187/index.m3u8
-#EXTINF:25,Dyn Sport 08
-http://46.244.99.71:8181/stream/188/index.m3u8
-#EXTINF:0,Dyn Sport 10
-http://46.244.99.71:8181/stream/190/index.m3u8
-#EXTINF:25,Dyn Sport 13
-http://46.244.99.71:8181/stream/193/index.m3u8
-#EXTINF:25,Dyn Sport 14
-http://46.244.99.71:8181/stream/194/index.m3u8
-#EXTINF:25,Dyn Sport 15
-http://46.244.99.71:8181/stream/195/index.m3u8
-#EXTINF:0,Dyn Sport 16
-http://46.244.99.71:8181/stream/196/index.m3u8
-#EXTINF:0,Dyn Sport 18
-http://46.244.99.71:8181/stream/198/index.m3u8
-#EXTINF:25,Dyn Sport 17
-http://46.244.99.71:8181/stream/197/index.m3u8
-#EXTINF:25,Dyn Sport 21
-http://46.244.99.71:8181/stream/201/index.m3u8
-#EXTINF:25,Dyn Sport 19
-http://46.244.99.71:8181/stream/199/index.m3u8
-#EXTINF:0,Dyn Sport 20
-http://46.244.99.71:8181/stream/200/index.m3u8
-#EXTINF:0,Dyn Sport 23
-http://46.244.99.71:8181/stream/203/index.m3u8
-#EXTINF:0,Dyn Sport 22
-http://46.244.99.71:8181/stream/202/index.m3u8
-#EXTINF:0,Dyn Sport 24
-http://46.244.99.71:8181/stream/204/index.m3u8
-#EXTINF:25,Dyn Sport 25
-http://46.244.99.71:8181/stream/205/index.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN HD

@@ -4,7 +4,7 @@ https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3
 https://ios.cdn.dejacast.com/live//frftv3/tracks-v1a1/mono.ts.m3u8?from=1796459665&to=1796488465&session=yMzLQUKxXlZMDjzK&source=cms&token=LyTpWoC-WLaKWpStlfA9k7nd68w=
 #EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam.png",Hyam
-https://ios.cdn.dejacast.com/live/hyam/tracks-v1a1/mono.ts.m3u8?from=1796817873&to=1796846673&session=rlhvNYtMA7a9I8IY&source=cms&token=defen05tcHevQmyS1rKGELV44a4=
+https://sifnos.cdn.dejacast.com/live/hyam/tracks-v1a1/mono.ts.m3u8?from=1796908001&to=1796936801&session=mR7eKhWmB7ndrOLa&source=cms&token=kbnHlUPBlrR_iecx5rP3TEc-7t0=
 #EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam2.png",Hyam 2
 #EXTINF:-1 tvg-id="AntenaSport.ro@HD" "tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg",Antena Sport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8

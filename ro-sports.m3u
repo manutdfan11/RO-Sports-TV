@@ -98,13 +98,13 @@ https://live.colatvromania.com/pr5/manifest
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD
-https://dilos.cdn.dejacast.com/live/ppv1/ppv1.m3u8?from=1796930945&to=1796945365&session=YgvHFV5rHDfV78mv&source=cms&token=qkiVicYytGrevniBuxSF2xqguN4=
+https://ios.cdn.dejacast.com/live/ppv1/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
 #EXTINF:-1 tvg-id="PrimaSportPPV2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv2.png",group-title="PPV",Prima Sport PPV 2 HD
-https://dilos.cdn.dejacast.com/live/ppv2/ppv2.m3u8?from=1796930945&to=1796945365&session=YgvHFV5rHDfV78mv&source=cms&token=qkiVicYytGrevniBuxSF2xqguN4=
+https://ios.cdn.dejacast.com/live/ppv2/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
 #EXTINF:-1 tvg-id="PrimaSportPPV3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv3.png",group-title="PPV",Prima Sport PPV 3 HD
-https://dilos.cdn.dejacast.com/live/ppv3/ppv3.m3u8?from=1796930945&to=1796945365&session=YgvHFV5rHDfV78mv&source=cms&token=qkiVicYytGrevniBuxSF2xqguN4=
+https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
 #EXTINF:-1 tvg-id="PrimaSportPPV4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv4.png",group-title="PPV",Prima Sport PPV 4 HD
-https://dilos.cdn.dejacast.com/live/ppv4/ppv4.m3u8?from=1796930945&to=1796945365&session=YgvHFV5rHDfV78mv&source=cms&token=qkiVicYytGrevniBuxSF2xqguN4=
+https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
 http://92.83.151.161:8808/play/a04m/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD

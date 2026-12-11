@@ -84,7 +84,7 @@ http://92.83.151.161:8808/play/a05k/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-https://live.colatvromania.com/pr5/manifest
+https://ios.cdn.dejacast.com/live/prima-sport-5/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
 #EXTINF:-1 tvg-id="PrimaSport1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-1.png",Prima Sport 1 HD (Backup)
 https://live.colatvromania.com/pr1/manifest
 #EXTINF:-1 tvg-id="PrimaSport2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-2.png",Prima Sport 2 HD (Backup)

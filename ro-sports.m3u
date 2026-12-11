@@ -34,8 +34,6 @@ https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 13 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1,EHF EURO 2026 | NORWAY VS MONTENEGRO - LIVE
-http://46.244.99.71:8181/stream/181/index.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
 #EXTINF:-1 tvg-id="VoyoSport1.ro@HD",Voyo Sport 1 HD
@@ -54,13 +52,13 @@ http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
 http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8
+https://live.colatvromania.com/digisport1/manifest
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd.m3u8
+https://live.colatvromania.com/digisport2/manifest
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd.m3u8
+https://live.colatvromania.com/digisport3/manifest
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n.m3u8
+https://live.colatvromania.com/digisport4/manifest
 #EXTINF:-1 tvg-id="Digi4K.ro@4K "tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/DIGI_4K.jpg?utm_source=ro.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",Digi 4K
 https://zzytv.ddns.net/stream/UHD-DIGI-4K.ts
 #EXTINF:-1,Eurosport 1 HD
@@ -86,11 +84,17 @@ http://92.83.151.161:8808/play/a05k/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-https://dilos.cdn.dejacast.com/live/prima-sport-5/prima-sport-5.m3u8?from=1796930945&to=1796945365&session=YgvHFV5rHDfV78mv&source=cms&token=qkiVicYytGrevniBuxSF2xqguN4=
+https://live.colatvromania.com/pr5/manifest
+#EXTINF:-1 tvg-id="PrimaSport1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-1.png",Prima Sport 1 HD (Backup)
+https://live.colatvromania.com/pr1/manifest
+#EXTINF:-1 tvg-id="PrimaSport2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-2.png",Prima Sport 2 HD (Backup)
+https://live.colatvromania.com/pr2/manifest
+#EXTINF:-1 tvg-id="PrimaSport3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-3.png",Prima Sport 3 HD (Backup)
+https://live.colatvromania.com/pr3/manifest
 #EXTINF:-1 tvg-id="PrimaSport4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-4.png",Prima Sport 4 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd.m3u8
+https://live.colatvromania.com/pr4/manifest
 #EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw.m3u8
+https://live.colatvromania.com/pr5/manifest
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD

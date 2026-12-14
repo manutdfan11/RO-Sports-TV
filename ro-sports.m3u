@@ -52,21 +52,21 @@ http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
 http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
-https://live.colatvromania.com/digisport1/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444072
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)
-https://live.colatvromania.com/digisport2/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444077
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD (Backup)
-https://live.colatvromania.com/digisport3/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD (Backup)
-https://live.colatvromania.com/digisport4/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444087
 #EXTINF:-1 tvg-id="Digi4K.ro@4K "tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/DIGI_4K.jpg?utm_source=ro.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",Digi 4K
-https://zzytv.ddns.net/stream/UHD-DIGI-4K.ts
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444092
 #EXTINF:-1,Eurosport 1 HD
 http://91.235.165.117:8002/play/a093/index.m3u8
 #EXTINF:-1,EuroSport 2 HD
 http://91.235.165.117:8002/play/a085/index.m3u8
 #EXTINF:-1 tvg-id="EuroSport4K.ro@4K" "tvg-logo="https://ddtvnews.HDhu/sites/default/files/styles/normal_size/public/wide_images/eurosport_4k_wide.png",EuroSport 4K
-https://zzytv.ddns.net/stream/UHD-Eurosport-4K.ts
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444119
 #EXTINF:-1 tvg-id="Fast&FunBox.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Fast%26FunBox.svg",Fast&FunBox HD
 http://92.180.26.103:80/stream/42/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/a7b09GAjrqFZWe7yW5y9.png",Fight Box HD
@@ -84,17 +84,17 @@ http://92.83.151.161:8808/play/a05k/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-https://ios.cdn.dejacast.com/live/prima-sport-5/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
 #EXTINF:-1 tvg-id="PrimaSport1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-1.png",Prima Sport 1 HD (Backup)
-https://live.colatvromania.com/pr1/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444099
 #EXTINF:-1 tvg-id="PrimaSport2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-2.png",Prima Sport 2 HD (Backup)
-https://live.colatvromania.com/pr2/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444102
 #EXTINF:-1 tvg-id="PrimaSport3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-3.png",Prima Sport 3 HD (Backup)
-https://live.colatvromania.com/pr3/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444105
 #EXTINF:-1 tvg-id="PrimaSport4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-4.png",Prima Sport 4 HD (Backup)
-https://live.colatvromania.com/pr4/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444108
 #EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
-https://live.colatvromania.com/pr5/manifest
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444110
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD

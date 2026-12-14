@@ -36,10 +36,22 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
-#EXTINF:-1,Norway VS Spain (EHF) - LIVE source 1
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941426
-#EXTINF:-1,Norway VS Spain (EHF) - LIVE source 2
+#EXTINF:-1,Hungary VS Denmark (EHF) - LIVE source 1
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=3306
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 2
 http://46.244.99.71:8181/stream/181/index.m3u8
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 3
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=960450
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 4
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=559020
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 5
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941423
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 6
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=894971
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 7
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=3220
+#EXTINF:-1,Hungary VS Denamark (EHF) - LIVE source 8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=3377
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD

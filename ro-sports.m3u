@@ -71,8 +71,8 @@ https://zzytv.ddns.net/stream/UHD-Eurosport-4K.ts
 http://92.180.26.103:80/stream/42/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/a7b09GAjrqFZWe7yW5y9.png",Fight Box HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
-#EXTINF:-1 tvg-id="Motorvision+.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Motorvision%2B_2023.svg",Motorvision+ HD
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
+#EXTINF:-1 tvg-id="MotorvisionPlus.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Motorvision%2B_2023.svg",Motorvision+ HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e2/Nautical_Channel_%282020%29.svg",Nautical Channel HD
 https://streams2.sofast.tv/ptnr-yupptv/title-Nautical_TV/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/eff1da79-1c05-43df-a4c7-6b3e133d278b/2.m3u8
 #EXTINF:-1,Prima Sport 1 HD

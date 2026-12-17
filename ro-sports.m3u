@@ -4,7 +4,7 @@ https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3
 https://sifnos.cdn.dejacast.com/live/frftv3/tracks-v1a1/mono.ts.m3u8?from=1797065967&to=1797094767&session=Uv2jAj4IVZHoI5Rc&source=cms&token=uTqnes369qoEfLERf_pwgidBcYU=
 #EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam.png",Hyam
-https://sifnos.cdn.dejacast.com/live/hyam/tracks-v1a1/mono.ts.m3u8?from=1796908001&to=1796936801&session=mR7eKhWmB7ndrOLa&source=cms&token=kbnHlUPBlrR_iecx5rP3TEc-7t0=
+https://serifos.cdn.dejacast.com/live//hyam/tracks-v1a1/mono.ts.m3u8?from=1797528012&to=1797556812&session=70g0f5Y92XR4mrdg&source=cms&token=9yC6jUTDWBERhookMFnWkIVmKFE=
 #EXTINF:-1 tvg-id="Hyam.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/hyam2.png",Hyam 2
 #EXTINF:-1 tvg-id="AntenaSport.ro@HD" "tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg",Antena Sport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
@@ -36,10 +36,6 @@ https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
-#EXTINF:-1,🤾 European Championship Women : Montenegro W 🇲🇪 vs Denmark W 🇩🇰 - LIVE source 1
-http://46.244.99.71:8181/stream/181/index.m3u8
-#EXTINF:-1,🤾 European Championship Women : France W 🇫🇷 vs Sweden W 🇸🇪 - LIVE source 1
-http://46.244.99.71:8181/stream/182/index.m3u8
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
@@ -101,13 +97,13 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444110
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
 #EXTINF:-1 tvg-id="PrimaSportPPV1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv1.png",group-title="PPV",Prima Sport PPV 1 HD
-https://ios.cdn.dejacast.com/live/ppv1/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
+https://serifos.cdn.dejacast.com/live//ppv1/tracks-v1a1/mono.ts.m3u8?from=1797528012&to=1797556812&session=70g0f5Y92XR4mrdg&source=cms&token=9yC6jUTDWBERhookMFnWkIVmKFE=
 #EXTINF:-1 tvg-id="PrimaSportPPV2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv2.png",group-title="PPV",Prima Sport PPV 2 HD
-https://ios.cdn.dejacast.com/live/ppv2/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
+https://serifos.cdn.dejacast.com/live//ppv2/tracks-v1a1/mono.ts.m3u8?from=1797528012&to=1797556812&session=70g0f5Y92XR4mrdg&source=cms&token=9yC6jUTDWBERhookMFnWkIVmKFE=
 #EXTINF:-1 tvg-id="PrimaSportPPV3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv3.png",group-title="PPV",Prima Sport PPV 3 HD
-https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
+https://serifos.cdn.dejacast.com/live//ppv3/tracks-v1a1/mono.ts.m3u8?from=1797528012&to=1797556812&session=70g0f5Y92XR4mrdg&source=cms&token=9yC6jUTDWBERhookMFnWkIVmKFE=
 #EXTINF:-1 tvg-id="PrimaSportPPV4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv4.png",group-title="PPV",Prima Sport PPV 4 HD
-https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1797009108&to=1797037908&session=pUI7GARNvpzS1EwG&source=cms&token=zP8piBaJqfXiqWwrhdoP-pzAsGY=
+https://serifos.cdn.dejacast.com/live//ppv4/tracks-v1a1/mono.ts.m3u8?from=1797528012&to=1797556812&session=70g0f5Y92XR4mrdg&source=cms&token=9yC6jUTDWBERhookMFnWkIVmKFE=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
 http://92.83.151.161:8808/play/a04m/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD

@@ -51,13 +51,13 @@ http://92.83.151.161:8808/play/a048/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
 http://92.83.151.161:8808/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444072
+http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444077
+http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_2/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
+http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444087
+http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
 #EXTINF:-1 tvg-id="Digi4K.ro@4K "tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/DIGI_4K.jpg?utm_source=ro.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",Digi 4K
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444092
 #EXTINF:-1,Eurosport 1 HD
@@ -83,15 +83,15 @@ http://92.83.151.161:8808/play/a05k/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-1.png",Prima Sport 1 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444099
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-2.png",Prima Sport 2 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444102
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_2/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-3.png",Prima Sport 3 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444105
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_3/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-4.png",Prima Sport 4 HD (Backup)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444107
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_4/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444110
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K

@@ -124,12 +124,14 @@ http://92.83.151.161:8808/play/a05l/index.m3u8
 http://edge01.cdn.omxx.net/live/ro/ro/unit/sport_extra_hd/index.m3u8
 #EXTINF:-1 tvg-id="TheFishing&HuntingChannel.ro@HD",The Fishing & Hunting Channel HD
 http://91.235.165.117:8002/play/a086/index.m3u8
-#EXTINF:-1 tvg-id="TVR1.ro@SD",TVR 1
+#EXTINF:-1 tvg-id="TVR1.ro@HD",TVR 1 HD
 https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
+#EXTINF:-1 tvg-id="TVR1.ro@HD",TVR 1 HD (Backup)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/tvr_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro@HD",TVR Sport HD
 https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro@HD",TVR Sport HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/tvr_sport/index.m3u8
+http://edge02.cdn.omxx.net/live/ro/ro/unit/tvr_sport/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr@SD",TV5Monde Europe
 https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
 #EXTINF:-1 tvg-id="Moldova1.md@SD",Moldova 1

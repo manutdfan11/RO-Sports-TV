@@ -35,13 +35,17 @@ https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:0 tvg-rec="0",NBA Christmas Day (AntenaPLAY) (Live during events)
 https://vod77cdn.antenaplay.ro/antena1/2026/12/07/fb582c56efa0a8003df792d29ee8b84e96eaa19b369b7678865c3b2e11260d02_720p-wide.mp4/index.m3u8
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
-https://live14digi.antenaplay.ro/live2_sdi15/live2_sdi15.m3u8?version=1&session=838UZT2iWAWmWbzTUnLC&starttime=1797779113&endtime=1797793543&source=web&token=0dUtN4bl2-WSczEUqvSUPzUbET8=
+https://github.com/manutdfan11/antenaplay-ro-all-channels/raw/refs/heads/main/Video.Guru_20261219-132614053.mp4
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
+#EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/antena_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
+#EXTINF:-1 tvg-id="Antena3CNN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD
 http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD
@@ -106,18 +110,26 @@ https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1797767388&
 https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1797767388&to=1797796188&session=K0UshHxcVcuv19kI&source=cms&token=EqmTOJunazEzitQyeBgeUvt_2dw=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
 http://92.83.151.161:8808/play/a04m/index.m3u8
+#EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD
 http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_arena_hd/index.m3u8
 #EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD",Realitatea Sportiva (720p)
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD
 http://92.83.151.161:8808/play/a05l/index.m3u8
+#EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/sport_extra_hd/index.m3u8
 #EXTINF:-1 tvg-id="TheFishing&HuntingChannel.ro@HD",The Fishing & Hunting Channel HD
 http://91.235.165.117:8002/play/a086/index.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD",TVR 1
 https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
-#EXTINF:-1 tvg-id="TVRSport.ro@SD",TVR Sport
+#EXTINF:-1 tvg-id="TVRSport.ro@HD",TVR Sport HD
 https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8
+#EXTINF:-1 tvg-id="TVRSport.ro@HD",TVR Sport HD (Backup)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/tvr_sport/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr@SD",TV5Monde Europe
 https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
 #EXTINF:-1 tvg-id="Moldova1.md@SD",Moldova 1

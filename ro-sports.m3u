@@ -47,13 +47,13 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN (Backup)
 http://edge01.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD
-http://92.83.151.161:8808/play/a041/index.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444072
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD
-http://92.83.151.161:8808/play/a046/index.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444077
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD
-http://92.83.151.161:8808/play/a048/index.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
-http://92.83.151.161:8808/play/a04d/index.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444087
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
 http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)
@@ -79,11 +79,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playli
 #EXTINF:-1 tvg-id="NauticalChannel.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e2/Nautical_Channel_%282020%29.svg",Nautical Channel HD
 https://streams2.sofast.tv/ptnr-yupptv/title-Nautical_TV/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/f2e7e4ed-1b9c-4404-9fc6-41d0d13880b7/eff1da79-1c05-43df-a4c7-6b3e133d278b/2.m3u8
 #EXTINF:-1,Prima Sport 1 HD
-http://92.83.151.161:8808/play/a05j/index.m3u8
+http://91.235.165.117:8001/play/a07x/index.m3u8
 #EXTINF:-1,Prima Sport 2 HD
 http://91.235.165.117:8001/play/a07y/index.m3u8
 #EXTINF:-1,Prima Sport 3 HD
-http://92.83.151.161:8808/play/a05k/index.m3u8
+http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
@@ -109,7 +109,7 @@ https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1797767388&
 #EXTINF:-1 tvg-id="PrimaSportPPV4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/ppv4.png",group-title="PPV",Prima Sport PPV 4 HD
 https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1797767388&to=1797796188&session=K0UshHxcVcuv19kI&source=cms&token=EqmTOJunazEzitQyeBgeUvt_2dw=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
-http://92.83.151.161:8808/play/a04m/index.m3u8
+http://91.235.165.117:8001/play/a08s/index.m3u8﻿
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD (Backup)
 http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD
@@ -119,7 +119,7 @@ http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_arena_hd/index.m3u8
 #EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD",Realitatea Sportiva (720p)
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD
-http://92.83.151.161:8808/play/a05l/index.m3u8
+http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD (Backup)
 http://edge01.cdn.omxx.net/live/ro/ro/unit/sport_extra_hd/index.m3u8
 #EXTINF:-1 tvg-id="TheFishing&HuntingChannel.ro@HD",The Fishing & Hunting Channel HD

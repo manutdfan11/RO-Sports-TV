@@ -5,14 +5,18 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
-#EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 1
+#EXTINF:-1,Crvena zvezda 🇷🇸 vs Baskonia 🇪🇸 - LIVE source 1
 https://papacito.cfd/m3u/1562988/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk4OCIsImlhdCI6MTc5ODA0MDM0NCwiZXhwIjoxNzk4MDY5MTQ0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.ZUUy5wcBZQBZ-2E6M5xqPfY7mhrUKBYV80WR4Ror-O0
-#EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 2
+#EXTINF:-1,Crvena zvezda 🇷🇸 vs Baskonia 🇪🇸 - LIVE source 2
 https://papacito.cfd/m3u/1562945/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk0NSIsImlhdCI6MTc5ODA0MDM0NCwiZXhwIjoxNzk4MDY5MTQ0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.TMDNqkF3V2xfONamkr1pH8FbGu9PRwYFvkZgx-Zgx1A
 #EXTINF:-1,BC Žalgiris vs Valencia Basket source 1
 https://papacito.cfd/m3u/1562986/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk4NiIsImlhdCI6MTc5ODA0NzIyMCwiZXhwIjoxNzk4MDc2MDIwLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.K-b4XDDGTCyCQ0fUzOsqyLovipDUXtmdNPCxK4aCuqU
 #EXTINF:-1,BC Žalgiris vs Valencia Basket source 2
 https://papacito.cfd/m3u/1562884/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjg4NCIsImlhdCI6MTc5ODA0NzIyMCwiZXhwIjoxNzk4MDc2MDIwLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.Hb8Nw_Ld0evY9FVJ6ZS85_EB1GHCGx8PPURBiU_3jPE
+#EXTINF:-1,Maccabi Tel Aviv 🇮🇱 vs Anadolu Efes 🇹🇷 source 1
+http://edge02.cdn.omxx.net/live/gr/gr/unit/nova_sports_3_hd/index.m3u8
+#EXTINF:-1,Olimpia Milano 🇮🇹 vs Paris 🇫🇷 source 1
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv2.png",FRF TV 2
 https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142243&to=1796171043&session=lijHeO2FRg3hW9k1&source=cms&token=1L_13li_uqm2JL664jXL7J2pons=
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3

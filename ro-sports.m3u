@@ -6,10 +6,8 @@
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
 #EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 1
-https://papacito.cfd/m3u/2167611/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjE2NzYxMSIsImlhdCI6MTc5ODAzOTk3NiwiZXhwIjoxNzk4MDY4Nzc2LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.suPRCebSsck2nJKclCt3GTnoOfXQrkWSYO4fjD6Eo2M
-#EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 2
 https://papacito.cfd/m3u/1562988/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk4OCIsImlhdCI6MTc5ODA0MDM0NCwiZXhwIjoxNzk4MDY5MTQ0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.ZUUy5wcBZQBZ-2E6M5xqPfY7mhrUKBYV80WR4Ror-O0
-#EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 3
+#EXTINF:-1,Dubai Basketball vs Panathinaikos BC - LIVE source 2
 https://papacito.cfd/m3u/1562945/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk0NSIsImlhdCI6MTc5ODA0MDM0NCwiZXhwIjoxNzk4MDY5MTQ0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.TMDNqkF3V2xfONamkr1pH8FbGu9PRwYFvkZgx-Zgx1A
 #EXTINF:-1,BC Žalgiris vs Valencia Basket source 1
 https://papacito.cfd/m3u/1562986/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMTU2Mjk4NiIsImlhdCI6MTc5ODA0NzIyMCwiZXhwIjoxNzk4MDc2MDIwLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.K-b4XDDGTCyCQ0fUzOsqyLovipDUXtmdNPCxK4aCuqU
@@ -87,7 +85,7 @@ http://91.235.165.117:8002/play/a085/index.m3u8
 #EXTINF:-1 tvg-id="EuroSport4K.ro@4K" "tvg-logo="https://ddtvnews.HDhu/sites/default/files/styles/normal_size/public/wide_images/eurosport_4k_wide.png",EuroSport 4K
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444119
 #EXTINF:-1 tvg-id="Fast&FunBox.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Fast%26FunBox.svg",Fast&FunBox HD
-http://92.180.26.103:80/stream/42/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/fast_and_fun_box/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FightBox.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/a7b09GAjrqFZWe7yW5y9.png",Fight Box HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-id="MotorvisionPlus.ro@HD" "tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Motorvision%2B_2023.svg",Motorvision+ HD

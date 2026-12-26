@@ -62,6 +62,12 @@ http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_mix/index.m3u8
 http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_plus/index.m3u8
 #EXTINF:-1,Sky Sports NFL
 http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_nfl/index.m3u8
+#EXTINF:-1,Sky Sports Cricket
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_cricket_hd/index.m3u8
+#EXTINF:-1,Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1,Premier Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 #EXTINF:-1,Hub Premier 1
 http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_1/index.m3u8
 #EXTINF:-1,Hub Premier 2

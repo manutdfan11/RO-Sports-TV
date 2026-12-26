@@ -48,6 +48,16 @@ http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/82942
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/829782.m3u8
 #EXTINF:-1,UK: Sky Sports Premier League FHD
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/829791.m3u8
+#EXTINF:-1,Spurs vs. Bournemouth
+https://papacito.cfd/m3u/2006131/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjAwNjEzMSIsImlhdCI6MTc5ODI5NzE5NywiZXhwIjoxNzk4MzI1OTk3LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.Nf_SqIIXihrtcgFhKa5QuG4nIuR_BpS9MGKUHzGT2Lw
+#EXTINF:0 tvg-rec="0",Ipswich Town vs. Brentford
+https://papacito.cfd/m3u/2006130/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjAwNjEzMCIsImlhdCI6MTc5ODI5NzA4MywiZXhwIjoxNzk4MzI1ODgzLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.yyqXxwmkUr5neq9wD63uTZJDDZjp_CwrTsoexC0Rj4w
+#EXTINF:0 tvg-rec="0",Fulham vs. Brighton
+https://papacito.cfd/m3u/2006129/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjAwNjEyOSIsImlhdCI6MTc5ODI5NzAwMCwiZXhwIjoxNzk4MzI1ODAwLCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.DLXkhi07i47zi3S-HM6PSxrSEzZ7S3gnkNocnluQdQE
+#EXTINF:0 tvg-rec="0",Everton vs. Sunderland
+https://papacito.cfd/m3u/2006132/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjAwNjEzMiIsImlhdCI6MTc5ODI5Njg5NCwiZXhwIjoxNzk4MzI1Njk0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.a3FZyhpn3Z_cOaPrw8_5Jh-yh6HOYPB3RU79Q5amIg0
+#EXTINF:0 tvg-rec="0",Portsmouth vs. Watford
+https://papacito.cfd/m3u/2113613/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjExMzYxMyIsImlhdCI6MTc5ODI5Njc1OCwiZXhwIjoxNzk4MzI1NTU4LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiJlYzA2NzQ1Yy1lYzBhLTRkMzQtODFlYS04NTk5ODQ5YzgzNjgifQ.RfhQWrU3QvDe1T2gmmTJBtHLUt546szP0v2_O4WlHfo
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
 https://github.com/manutdfan11/antenaplay-ro-all-channels/raw/refs/heads/main/Video.Guru_20261219-132614053.mp4
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1

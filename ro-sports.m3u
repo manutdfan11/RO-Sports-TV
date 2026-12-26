@@ -42,8 +42,12 @@ http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/41855
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418555.m3u8
 #EXTINF:-1,CA: TSN 4
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418534.m3u8
-#EXTINF:-1,UK: TNT Sports 1 HD
-http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/829420.m3u8
+#EXTINF:-1,UK: TNT Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_1_fhd/index.m3u8
+#EXTINF:-1,UK: TNT Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_2_fhd/index.m3u8
+#EXTINF:-1,UK: TNT Sports 3
+http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_3_fhd/index.m3u8
 #EXTINF:-1,Sky Sports Main Event
 http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_main_event_fhd/index.m3u8
 #EXTINF:-1,Sky Sports Premier League

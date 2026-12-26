@@ -42,6 +42,14 @@ http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/41855
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418555.m3u8
 #EXTINF:-1,CA: TSN 4
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418534.m3u8
+#EXTINF:-1,DAZN 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/dazn_1/index.m3u8
+#EXTINF:-1,DAZN 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/dazn_2_fhd/index.m3u8
+#EXTINF:-1,Eurosport 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_1_fhd/index.m3u8
+#EXTINF:-1,Eurosport 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_2_fhd/index.m3u8
 #EXTINF:-1,UK: TNT Sports 1
 http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_1_fhd/index.m3u8
 #EXTINF:-1,UK: TNT Sports 2
@@ -64,10 +72,22 @@ http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_plus/index.m3u8
 http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_nfl/index.m3u8
 #EXTINF:-1,Sky Sports Cricket
 http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_cricket_hd/index.m3u8
+#EXTINF:-1,Sky Sports Action
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_action/index.m3u8
+#EXTINF:-1,Sky Sports F1
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_f1_hd/index.m3u8
+#EXTINF:-1,Sky Sports Golf
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_golf_fhd/index.m3u8
+#EXTINF:-1,Sky Sports Racing
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_racing_fhd/index.m3u8
+#EXTINF:-1,Sky Sports News
+http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_news_fhd/index.m3u8
 #EXTINF:-1,Premier Sports 1
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 #EXTINF:-1,Premier Sports 2
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+#EXTINF:-1,Premier Sports 3
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_3/index.m3u8
 #EXTINF:-1,Hub Premier 1
 http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_1/index.m3u8
 #EXTINF:-1,Hub Premier 2

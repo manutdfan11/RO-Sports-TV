@@ -38,6 +38,8 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 http://edge02.cdn.omxx.net:80/live/ar/qa/alkass/alkass_5/index.m3u8
 #EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 3
 http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
+#EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 4
+https://liveplay1.camel4.live/live/27551_12551405_vjxm8ghen22kr6o.m3u8?txSecret=88e01713d424c7759a7c55b7a61f9b29&txTime=6B3143FF&lat=9000
 #EXTINF:-1,NHL Network USA
 http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1,CA: TSN 1

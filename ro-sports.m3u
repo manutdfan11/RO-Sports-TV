@@ -32,16 +32,6 @@ https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 12 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-#EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 2
-http://edge02.cdn.omxx.net:80/live/ar/qa/alkass/alkass_5/index.m3u8
-#EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 3
-http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
-#EXTINF:-1 tvg-id="AFC.asia@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/rxn/6c14420c-422d-4993-bee1-52a4b5c68485.avif?default=2e0a191c-8ea5-4fed-bfc1-e2be5e733fad",Al Nassr Club - Al Wasl FC source 4
-https://liveplay1.camel4.live/live/27551_12551405_vjxm8ghen22kr6o.m3u8?txSecret=e92f5e4914ba7f49ce992ea6d36e6a9c&txTime=6B314609&lat=9000&auth=3dc3dc9a4927d44ec74fa17122d781c4
-#EXTINF:-1,NHL Network USA
-http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1,CA: TSN 1
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418553.m3u8
 #EXTINF:-1,CA: TSN 2
@@ -50,92 +40,22 @@ http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/41855
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418555.m3u8
 #EXTINF:-1,CA: TSN 4
 http://global-streamz.xyz:5050/live/johnnycastillo220@gmail.com/gaVUsHLaEd/418534.m3u8
-#EXTINF:-1,DAZN 1
-http://edge02.cdn.omxx.net/live/en/uk/unit/dazn_1/index.m3u8
-#EXTINF:-1,DAZN 2
-http://edge02.cdn.omxx.net/live/en/uk/unit/dazn_2_fhd/index.m3u8
-#EXTINF:-1,Eurosport 1
-http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_1_fhd/index.m3u8
-#EXTINF:-1,Eurosport 2
-http://edge02.cdn.omxx.net/live/en/uk/unit/eurosport_2_fhd/index.m3u8
-#EXTINF:-1,UK: TNT Sports 1
-http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_1_fhd/index.m3u8
-#EXTINF:-1,UK: TNT Sports 2
-http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_2_fhd/index.m3u8
-#EXTINF:-1,UK: TNT Sports 3
-http://edge02.cdn.omxx.net/live/en/uk/unit/tnt_sports_3_fhd/index.m3u8
-#EXTINF:-1,Sky Sports Main Event
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_main_event_fhd/index.m3u8
-#EXTINF:-1,Sky Sports Premier League
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_premier_league_fhd/index.m3u8
-#EXTINF:-1,Sky Sports Football
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_football_fhd/index.m3u8
-#EXTINF:-1,Sky Sports+
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_arena/index.m3u8
-#EXTINF:-1,Sky Sports Mix
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_mix/index.m3u8
-#EXTINF:-1,Sky Sports News
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_plus/index.m3u8
-#EXTINF:-1,Sky Sports NFL
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_nfl/index.m3u8
-#EXTINF:-1,Sky Sports Cricket
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_cricket_hd/index.m3u8
-#EXTINF:-1,Sky Sports Action
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_action/index.m3u8
-#EXTINF:-1,Sky Sports F1
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_f1_hd/index.m3u8
-#EXTINF:-1,Sky Sports Golf
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_golf_fhd/index.m3u8
-#EXTINF:-1,Sky Sports Racing
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_racing_fhd/index.m3u8
-#EXTINF:-1,Sky Sports News
-http://edge02.cdn.omxx.net/live/en/uk/unit/sky_sports_news_fhd/index.m3u8
-#EXTINF:-1,Premier Sports 1
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
-#EXTINF:-1,Premier Sports 2
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
-#EXTINF:-1,Premier Sports 3
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_3/index.m3u8
-#EXTINF:-1,Hub Premier 1
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_1/index.m3u8
-#EXTINF:-1,Hub Premier 2
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_2/index.m3u8
-#EXTINF:-1,Hub Premier 3
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_3/index.m3u8
-#EXTINF:-1,Hub Premier 4
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_4/index.m3u8
-#EXTINF:-1,Hub Premier 5
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_5/index.m3u8
-#EXTINF:-1,Hub Premier 6
-http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_6/index.m3u8
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
 https://live77cdn2.antenaplay.ro/live2_sdi15/live2_sdi15.m3u8?secure=Q0AvgxfD3jHoFIul-xjtpg==,1798426800
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
-#EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/antena_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
-#EXTINF:-1 tvg-id="Antena3CNN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444072
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
 #EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444077
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
 #EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
 #EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444087
-#EXTINF:-1 tvg-id="DigiSport1.ro@HD "tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport2.ro@HD" "tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport3.ro@HD "tvg-logo="https://i.imgur.com/T1ci5UK.png",Digi Sport 3 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
-#EXTINF:-1 tvg-id="DigiSport4.ro@HD "tvg-logo="https://i.imgur.com/Knj9I6f.png",Digi Sport 4 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
 #EXTINF:-1 tvg-id="Digi4K.ro@4K "tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/DIGI_4K.jpg?utm_source=ro.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",Digi 4K
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444092
 #EXTINF:-1,Eurosport 1 HD
@@ -161,16 +81,6 @@ http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1,Prima Sport 4 HD
 http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1,Prima Sport 5 HD
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport1.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-1.png",Prima Sport 1 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport2.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-2.png",Prima Sport 2 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_2/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport3.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-3.png",Prima Sport 3 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_3/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport4.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-4.png",Prima Sport 4 HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_4_hd/index.m3u8
-#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/prima-sport-5.png",Prima Sport 5 HD (Backup)
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444110
 #EXTINF:-1 tvg-id="Prima4K.ro@UHD",Prima 4K
 https://zzytv.ddns.net/stream/UHD-Prima-4K.ts
@@ -184,18 +94,12 @@ https://ios.cdn.dejacast.com/live/ppv3/tracks-v1a1/mono.ts.m3u8?from=1797767388&
 https://ios.cdn.dejacast.com/live/ppv4/tracks-v1a1/mono.ts.m3u8?from=1797767388&to=1797796188&session=K0UshHxcVcuv19kI&source=cms&token=EqmTOJunazEzitQyeBgeUvt_2dw=
 #EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD
 http://91.235.165.117:8001/play/a08s/index.m3u8﻿
-#EXTINF:-1 tvg-id="ProTV.ro@HD",Pro TV HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_tv_hd/index.m3u8
 #EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD
 http://91.235.165.117:8001/play/a082/index.m3u8
-#EXTINF:-1 tvg-id="ProArena.ro@HD",Pro Arena HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_arena_hd/index.m3u8
 #EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD",Realitatea Sportiva (720p)
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD
 http://91.235.165.117:8001/play/a087/index.m3u8
-#EXTINF:-1 tvg-id="SportExtra.ro@HD",SportExtra HD (Backup)
-http://edge01.cdn.omxx.net/live/ro/ro/unit/sport_extra_hd/index.m3u8
 #EXTINF:-1 tvg-id="TheFishing&HuntingChannel.ro@HD",The Fishing & Hunting Channel HD
 http://91.235.165.117:8002/play/a086/index.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@HD",TVR 1 HD

@@ -109,7 +109,7 @@ http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_5/index.m3u8
 #EXTINF:-1,Hub Premier 6
 http://edge02.cdn.omxx.net/live/en/uk/unit/hub_premier_6/index.m3u8
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
-https://github.com/manutdfan11/antenaplay-ro-all-channels/raw/refs/heads/main/Video.Guru_20261219-132614053.mp4
+https://live77cdn2.antenaplay.ro/live2_sdi15/live2_sdi15.m3u8?secure=Q0AvgxfD3jHoFIul-xjtpg==,1798426800
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
 #EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
 #EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD

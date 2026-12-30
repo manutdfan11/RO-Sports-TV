@@ -59,10 +59,8 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1312002
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
 https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 #EXTINF:-1 tvg-id="VOYOSport1.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/r400xn/eaa8f9ab-9073-4e67-aafa-efd59fe2d64e.avif?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Sport 1
-https://vip-acasatv.online:25463/SZQETHYQEM/SZQETHYQEM/16677.m3u8
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1
-#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 2
-#EXTINF:-1 t#EXTINF:-1 tvg-id="VOYO.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo.net/rxn/?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Evenimente Live 1vg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
+https://vip-acasatv.online:25463/CYAQXRSFZA/CYAQXRSFZA/16677
+#EXTINF:-1 tvg-id="Antena1.ro@HD" "tvg-id="Antena1.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1 HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@HD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8

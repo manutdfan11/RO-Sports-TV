@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ROSportsTV1.ro@HD" "tvg-logo="https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/90875d11-f4dc-4b6c-9e1f-04b307d79c62.png",RO Sports TV 1
+#EXTINF:-1 tvg-id="ROSportsTV2.ro@HD" "tvg-logo="https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/ada0b74b-1bfa-44e7-959a-4a0886ec5119.png",RO Sports TV 2
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv2.png",FRF TV 2
 https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142243&to=1796171043&session=lijHeO2FRg3hW9k1&source=cms&token=1L_13li_uqm2JL664jXL7J2pons=
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv3.png",FRF TV 3
@@ -32,30 +34,6 @@ https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6_3000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt7/live2_srt7_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSportPPV13.ro@HD" "tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSttJM8y1o--nGhjljInF-2s5cizFi36n2WQFYuqdULTY5MgOog2Vl_EHg&s=10",Antena Sport PPV 12 (720p)
 https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
-#EXTINF:-1 tvg-id="858529" tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/sports/nhl network.png",┃USA┃ NHL NETWORK HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=858529
-#EXTINF:-1,CA: TSN 1
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902070
-#EXTINF:-1,CA: TSN 2
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902071
-#EXTINF:-1,CA: TSN 3
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902072
-#EXTINF:-1,CA: TSN 4
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902073
-#EXTINF:-1 tvg-id="1312004" group-title="┃UK┃ SKY SPORTS RAW DOLBY" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS RAW DOLBY/SKY SPORTS TENNIS.png",┃UK┃ SKY SPORTS TENNIS RAW 50FPS
-https://madelymaine.xyz/m3u/6556566now-sky-sports-tennis/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjU1NjU2Nm5vdy1za3ktc3BvcnRzLXRlbm5pcyIsImlhdCI6MTc5ODY1NzI0NCwiZXhwIjoxNzk4Njg2MDQ0LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiI5MGE2ZDkxOS03YzgxLTQwMmUtODc4NS1mNjVlMDc5NDcxYmMifQ.lSJuY2y9vaSIm9x6mogV-ez3xzuBwduzAyBhL6J5FR4
-#EXTINF:-1 tvg-id="1311998" group-title="┃UK┃ SKY SPORTS RAW DOLBY" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS RAW DOLBY/SKY SPORTS GOLF.png",┃UK┃ SKY SPORTS GOLF 50FPS
-https://madelymaine.xyz/m3u/now-sky-sports-g54545olf/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zcG9ydHMtZzU0NTQ1b2xmIiwiaWF0IjoxNzk4NjU3NTUwLCJleHAiOjE3OTg2ODYzNTAsImlwIjoiODYuMTIwLjEyNi43MyIsInVpZCI6IjkwYTZkOTE5LTdjODEtNDAyZS04Nzg1LWY2NWUwNzk0NzFiYyJ9._13F31jeS-dgx1XpXstQ3dV0stEs73y8QUXmdKFkvaU
-#EXTINF:-1 tvg-id="1311995" group-title="┃UK┃ SKY SPORTS RAW DOLBY" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS RAW DOLBY/SKY SPORTS CRICKET.png",┃UK┃ SKY SPORTS CRICKET RAW 50FPS
-https://madelymaine.xyz/m3u/now-sky-sports-cr4545icket/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zcG9ydHMtY3I0NTQ1aWNrZXQiLCJpYXQiOjE3OTg2NTc2MDAsImV4cCI6MTc5ODY4NjQwMCwiaXAiOiI4Ni4xMjAuMTI2LjczIiwidWlkIjoiOTBhNmQ5MTktN2M4MS00MDJlLTg3ODUtZjY1ZTA3OTQ3MWJjIn0.ZqB7sOo2Uy8rGkbwr8Y-Z1cNUUQH1oT1rpfrdJKgeWk
-#EXTINF:-1,┃NZ┃ SKY SPORT SELECT RAW 50FPS
-https://madelymaine.xyz/m3u/670267/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjcwMjY3IiwiaWF0IjoxNzk4NjU3NjY0LCJleHAiOjE3OTg2ODY0NjQsImlwIjoiODYuMTIwLjEyNi43MyIsInVpZCI6IjkwYTZkOTE5LTdjODEtNDAyZS04Nzg1LWY2NWUwNzk0NzFiYyJ9.z9XG3wP-YLIGw2PnkGeux4LI2y5XwwWIEkqY1KFUCvw
-#EXTINF:-1 tvg-id="1311997" group-title="┃UK┃ SKY SPORTS RAW DOLBY" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS RAW DOLBY/SKY SPORTS FOOTBALL.png",┃UK┃ SKY SPORTS FOOTBALL 50 FPS
-https://madelymaine.xyz/m3u/now-sky-s4546ports-football/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zNDU0NnBvcnRzLWZvb3RiYWxsIiwiaWF0IjoxNzk4NjU3ODAxLCJleHAiOjE3OTg2ODY2MDEsImlwIjoiODYuMTIwLjEyNi43MyIsInVpZCI6IjkwYTZkOTE5LTdjODEtNDAyZS04Nzg1LWY2NWUwNzk0NzFiYyJ9.5TPMYMrV-YmLbDeCGXvq9f8biNh4opk5gNc8pzdHBNY
-#EXTINF:-1,┃NZ┃ SKY SPORT 3 50 FPS
-https://madelymaine.xyz/m3u/2006131/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiMjAwNjEzMSIsImlhdCI6MTc5ODY1Nzg3NiwiZXhwIjoxNzk4Njg2Njc2LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiI5MGE2ZDkxOS03YzgxLTQwMmUtODc4NS1mNjVlMDc5NDcxYmMifQ.1Qh00sSyQ3z-Ggc7FZ09RFEaYhrACzLNszrjr7kmKGg
-#EXTINF:-1 tvg-id="1312002" group-title="┃UK┃ SKY SPORTS RAW DOLBY" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS RAW DOLBY/SKY SPORTS PREMIER LEAUGE.png",┃UK┃ SKY SPORTS PREMIER LEAUGE 50FPS
-https://madelymaine.xyz/m3u/now-sky-spo43344rts-premier-league/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoibm93LXNreS1zcG80MzM0NHJ0cy1wcmVtaWVyLWxlYWd1ZSIsImlhdCI6MTc5ODY1Nzk2OSwiZXhwIjoxNzk4Njg2NzY5LCJpcCI6Ijg2LjEyMC4xMjYuNzMiLCJ1aWQiOiI5MGE2ZDkxOS03YzgxLTQwMmUtODc4NS1mNjVlMDc5NDcxYmMifQ.RZep6lRebAFGzN6uVjrMN4r3Ik5JjNfstJfOoXvh51M
 #EXTINF:0 tvg-rec="0",NHL (AntenaPLAY) (Live during events)
 https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 #EXTINF:-1 tvg-id="VOYOSport1.ro@HD" "tvg-logo="https://cloudia.cms-ro.jyxo-tls.net/r400xn/eaa8f9ab-9073-4e67-aafa-efd59fe2d64e.avif?default=bfa9a271-fc26-41c3-9236-d86d77d9987b",VOYO Sport 1

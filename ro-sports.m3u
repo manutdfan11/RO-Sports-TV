@@ -2,12 +2,15 @@
 #EXTINF:-1 tvg-id="TwitchTV.uk@HD" "tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/79992d2e-016f-49e4-bd54-7f36915d6d55-profile_image-150x150.png",Matty FC (Twitch TV)
 https://twitch.n4ri.xyz/mattyfc__/index.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV1.ro@HD" "tvg-logo="https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/90875d11-f4dc-4b6c-9e1f-04b307d79c62.png",RO Sports TV 1
-http://57.128.184.116:80/stream/729/index.m3u8
+https://sxcce.dpdns.org/live/1326.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV2.ro@HD" "tvg-logo="https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/ada0b74b-1bfa-44e7-959a-4a0886ec5119.png",RO Sports TV 2
-https://stream.nuviosports.xyz/api/kaizu/m/k1.W4cTkKsWdadiP54n.Eyne0KcVewFKcTjb3Uu9bAbRkr0YxgBkqDxhAdACtK5RVWyYuOTJOULMy0eAWRxCc_fPuORkShoaRqTIywMNjlHYLnXsvmTrfUhmonjQod4Ifx0f6RLgZ32c6f5S1Pxs_FnotCUSUq273Qw9ugfyl9I4NOQphVAlbNoHGFpqRUA9WowV_6f8JesMnkZEmYnQoit0XDFQrzFmWdewyLLItkduyQ.fujc25ET4EbHvU4SrgWj-Q.m3u8
+https://sxcce.dpdns.org/live/1325.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV3.ro@HD" "tvg-logo="https://dynamic.design.com/preview/logodraft/e577afd3-e05e-4cfa-aaaf-1d090c4accf6/image/large.png",RO Sports TV 3
+https://sxcce.dpdns.org/live/1323.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV4.ro@HD" "tvg-logo="https://dynamic.design.com/preview/logodraft/6f276698-adf4-4af1-9af5-dfe3d07ffb33/image/large.png",RO Sports TV 4
+https://sxcce.dpdns.org/live/1324.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV5.ro@HD" "tvg-logo="https://dynamic.design.com/preview/logodraft/4c91af1b-51c7-493a-a9d8-a4ed20d8516d/image/large.png",RO Sports TV 5
+https://sxcce.dpdns.org/live/1322.m3u8
 #EXTINF:-1 tvg-id="ROSportsTV6.ro@HD" "tvg-logo="https://dynamic.design.com/preview/logodraft/39216312-ddac-4cd4-98c7-4755082a7ce0/image/large.png",RO Sports TV 6
 #EXTINF:-1 tvg-id="FRFTV.ro@HD" "tvg-logo="https://live-i.cdn.dejacast.com/frftv2.png",FRF TV 2
 https://dilos.cdn.dejacast.com/live/frftv2/tracks-v1a1/mono.ts.m3u8?from=1796142243&to=1796171043&session=lijHeO2FRg3hW9k1&source=cms&token=1L_13li_uqm2JL664jXL7J2pons=
